@@ -30,12 +30,12 @@ This file contains the metadata required by conda-build. An example file looks l
 > source:
 >   git_url: git://github.com/some_git_project/
 >   git_tag: Version-1-2-345
->   # or using full hash code:
->   # git_tag: 12c49b97db6b6c4f1944b36b5d6e15e626eae550 # master 2017/09/01
+>   \# or using full hash code:
+>   \# git_tag: 12c49b97db6b6c4f1944b36b5d6e15e626eae550 # master 2017/09/01
 >   patches:
 >     - some_patch_only_for_windows.patch  # [win]
 >
-> # this is a comment
+> \# this is a comment
 > requirements:
 >   build:
 >     - python                  3.5
@@ -43,7 +43,7 @@ This file contains the metadata required by conda-build. An example file looks l
 >     - only_for_build                  # this is a second comment
 >     - only_on_unix            8b      # [not win]
 >     - different_for_windows   7x      # [win]
-> #   - no_longer_needed        0.123
+> \#   - no_longer_needed        0.123
 >   run:
 >     - python                  3.5
 >     - other_package           1.2*
@@ -92,5 +92,5 @@ In some cases, the tests described in the meta.yaml file can fail even though th
 
 ## 4. Running and Debugging the recipe
 
-- This page [] describes how to run conda-build with the created recipe.
-- This page [] describes how to debug the build and troubleshoot errors in the recipe.
+- [This page](https://github.com/dstronczek/ilastik_py3win/wiki/Building-packages-with-Conda-on-Windows) describes how to run conda-build with the created recipe.
+- [This page](https://github.com/dstronczek/ilastik_py3win/wiki/Troubleshooting-Common-Errors-while-building-with-Conda-on-Windows) describes how to debug the build and troubleshoot common errors in the recipe.
