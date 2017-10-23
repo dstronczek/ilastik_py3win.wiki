@@ -21,5 +21,5 @@ To change the end-of-line-style, use an editor, like [Notepad++](https://notepad
 ## 2. Including the patch file in the recipe
 
 The file you created in the last step was created in the repositories main folder and needs to be moved or copied to the conda recipe folder.
-Then you need to add the patch to the [meta.yaml file]() under `source/patches`.
+Then you need to add the patch to the [meta.yaml file](https://github.com/dstronczek/ilastik_py3win/wiki/Creating-patches-for-Conda-recipes) under `source/patches`.
 You can then run the build normally.
