@@ -1,4 +1,4 @@
-# Building packages with Conda under Windows
+# Building packages with Conda on Windows
 
 This is a guide on how to create binaries for conda packages on Windows.
 
